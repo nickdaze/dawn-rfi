@@ -36,6 +36,7 @@
       "blocks": {
         "announcement_jD389j": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "25% OFF Thanksgiving Sale 11/23-11/29 on EVERYTHING (discount applied at checkout)",
             "link": ""
